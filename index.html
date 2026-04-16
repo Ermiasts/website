@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Shammah Technology Solutions | IT Services for Small Business</title>
+<meta name="description" content="Shammah Technology Solutions delivers managed IT, cybersecurity, cloud services, and IT consulting to small businesses across Canada's Lower Mainland and the US."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Sora:wght@400;600;700&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --blue-50: #E6F1FB;
+    --blue-100: #B5D4F4;
+    --blue-400: #378ADD;
+    --blue-600: #185FA5;
+    --blue-800: #0C447C;
+    --blue-900: #042C53;
+    --gray-50: #F1EFE8;
+    --gray-100: #D3D1C7;
+    --gray-400: #888780;
+    --gray-600: #5F5E5A;
+    --gray-900: #2C2C2A;
+    --white: #ffffff;
+    --font-display: 'Sora', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--gray-900);
+    background: var(--white);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  /* NAV */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid #e8edf3;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 68px;
+  }
+
+  .nav-logo {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--blue-800);
+    text-decoration: none;
+    letter-spacing: -0.3px;
+  }
+
+  .nav-logo span { color: var(--blue-400); }
+
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--gray-600);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--blue-600); }
+
+  .nav-cta {
+    background: var(--blue-600);
+    color: white !important;
+    padding: 0.5rem 1.25rem;
+    border-radius: var(--radius-md);
+    font-weight: 600 !important;
+    font-size: 0.875rem !important;
+    transition: background 0.2s !important;
+  }
+
+  .nav-cta:hover { background: var(--blue-800) !important; color: white !important; }
+
+  .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; border: none; background: none; padding: 4px; }
+  .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--gray-600); border-radius: 2px; }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-800) 50%, #1a5fa8 100%);
+    color: white;
+    padding: 100px 5% 90px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -100px;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: rgba(55,138,221,0.15);
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -120px; left: -60px;
+    width: 350px; height: 350px;
+    border-radius: 50%;
+    background: rgba(55,138,221,0.08);
+  }
+
+  .hero-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: rgba(55,138,221,0.25);
+    border: 1px solid rgba(55,138,221,0.4);
+    color: var(--blue-100);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 100px;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3.1rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero h1 span { color: #7ec8f7; }
+
+  .hero-sub {
+    font-size: 1.05rem;
+    color: rgba(255,255,255,0.75);
+    margin-bottom: 2.5rem;
+    max-width: 480px;
+  }
+
+  .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+  .btn-primary {
+    background: var(--blue-400);
+    color: white;
+    padding: 0.75rem 1.75rem;
+    border-radius: var(--radius-md);
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+
+  .btn-primary:hover { background: #2a78cb; transform: translateY(-1px); }
+
+  .btn-outline {
+    background: transparent;
+    color: white;
+    padding: 0.75rem 1.75rem;
+    border-radius: var(--radius-md);
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.4);
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s;
+    display: inline-block;
+  }
+
+  .btn-outline:hover { border-color: white; background: rgba(255,255,255,0.08); }
+
+  .hero-stats {
+    display: flex;
+    gap: 2rem;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.15);
+  }
+
+  .hero-stat-num {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: white;
+  }
+
+  .hero-stat-label {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.6);
+    margin-top: 2px;
+  }
+
+  .hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-card-stack {
+    position: relative;
+    width: 320px;
+    height: 320px;
+  }
+
+  .hero-card {
+    position: absolute;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: var(--radius-lg);
+    padding: 1.25rem 1.5rem;
+    backdrop-filter: blur(4px);
+  }
+
+  .hero-card-main {
+    width: 280px;
+    top: 30px; left: 20px;
+    z-index: 3;
+    background: rgba(255,255,255,0.12);
+  }
+
+  .hero-card-back {
+    width: 260px;
+    top: 10px; left: 40px;
+    z-index: 1;
+    opacity: 0.5;
+    transform: rotate(3deg);
+  }
+
+  .hc-icon {
+    width: 40px; height: 40px;
+    background: var(--blue-400);
+    border-radius: var(--radius-sm);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 0.75rem;
+    font-size: 1.1rem;
+  }
+
+  .hc-title {
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 0.3rem;
+  }
+
+  .hc-sub { font-size: 0.78rem; color: rgba(255,255,255,0.6); }
+
+  .hc-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 1rem; }
+
+  .hc-pill {
+    background: rgba(55,138,221,0.25);
+    border: 1px solid rgba(55,138,221,0.4);
+    color: var(--blue-100);
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 100px;
+  }
+
+  /* TRUST BAR */
+  .trust-bar {
+    background: var(--gray-50);
+    border-bottom: 1px solid var(--gray-100);
+    padding: 1.25rem 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--gray-600);
+    letter-spacing: 0.02em;
+  }
+
+  .trust-dot {
+    width: 8px; height: 8px;
+    background: var(--blue-400);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* SECTIONS */
+  section { padding: 80px 5%; }
+
+  .section-inner { max-width: 1100px; margin: 0 auto; }
+
+  .section-tag {
+    display: inline-block;
+    background: var(--blue-50);
+    color: var(--blue-600);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 100px;
+    margin-bottom: 1rem;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 3vw, 2.3rem);
+    font-weight: 700;
+    color: var(--blue-900);
+    line-height: 1.2;
+    letter-spacing: -0.3px;
+    margin-bottom: 1rem;
+  }
+
+  .section-sub {
+    font-size: 1rem;
+    color: var(--gray-600);
+    max-width: 580px;
+    margin-bottom: 3rem;
+    line-height: 1.7;
+  }
+
+  /* SERVICES */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.25rem;
+  }
+
+  .service-card {
+    background: var(--white);
+    border: 1px solid #dce8f5;
+    border-radius: var(--radius-lg);
+    padding: 1.75rem 1.5rem;
+    transition: box-shadow 0.2s, border-color 0.2s, transform 0.2s;
+    cursor: default;
+  }
+
+  .service-card:hover {
+    border-color: var(--blue-400);
+    box-shadow: 0 6px 24px rgba(24,95,165,0.1);
+    transform: translateY(-3px);
+  }
+
+  .svc-icon {
+    width: 48px; height: 48px;
+    background: var(--blue-50);
+    border-radius: var(--radius-md);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+  }
+
+  .svc-title {
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--blue-900);
+    margin-bottom: 0.4rem;
+  }
+
+  .svc-desc { font-size: 0.85rem; color: var(--gray-600); line-height: 1.6; }
+
+  /* WHY US */
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .why-points { display: flex; flex-direction: column; gap: 1.5rem; }
+
+  .why-point {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .why-num {
+    width: 36px; height: 36px;
+    background: var(--blue-600);
+    color: white;
+    border-radius: var(--radius-sm);
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .why-point-title {
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--blue-900);
+    margin-bottom: 0.25rem;
+  }
+
+  .why-point-desc { font-size: 0.875rem; color: var(--gray-600); line-height: 1.6; }
+
+  .why-visual {
+    background: linear-gradient(145deg, var(--blue-50) 0%, #daeeff 100%);
+    border-radius: var(--radius-lg);
+    padding: 2.5rem;
+    border: 1px solid #c5dff5;
+  }
+
+  .why-big-stat {
+    font-family: var(--font-display);
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--blue-800);
+    line-height: 1;
+    margin-bottom: 0.25rem;
+  }
+
+  .why-big-label {
+    font-size: 0.9rem;
+    color: var(--blue-600);
+    font-weight: 500;
+    margin-bottom: 2rem;
+  }
+
+  .mini-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+  .mini-stat {
+    background: white;
+    border-radius: var(--radius-md);
+    padding: 1rem;
+    border: 1px solid #c5dff5;
+  }
+
+  .mini-stat-num {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--blue-800);
+  }
+
+  .mini-stat-label { font-size: 0.78rem; color: var(--gray-600); margin-top: 2px; }
+
+  /* TESTIMONIALS */
+  .testimonials { background: var(--blue-900); color: white; }
+
+  .testimonials .section-title { color: white; }
+  .testimonials .section-sub { color: rgba(255,255,255,0.65); }
+
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .testi-card {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+  }
+
+  .testi-stars { color: #fbbf24; font-size: 0.9rem; letter-spacing: 2px; margin-bottom: 1rem; }
+
+  .testi-text {
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.8);
+    line-height: 1.7;
+    margin-bottom: 1.25rem;
+    font-style: italic;
+  }
+
+  .testi-author {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .testi-avatar {
+    width: 38px; height: 38px;
+    background: var(--blue-400);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: white;
+    flex-shrink: 0;
+  }
+
+  .testi-name { font-weight: 600; font-size: 0.875rem; color: white; }
+  .testi-role { font-size: 0.775rem; color: rgba(255,255,255,0.5); }
+
+  /* INDUSTRIES */
+  .industries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem;
+  }
+
+  .industry-card {
+    background: var(--blue-50);
+    border: 1px solid var(--blue-100);
+    border-radius: var(--radius-md);
+    padding: 1.25rem;
+    text-align: center;
+    transition: background 0.2s, border-color 0.2s;
+    cursor: default;
+  }
+
+  .industry-card:hover { background: var(--blue-100); border-color: var(--blue-400); }
+
+  .ind-icon { font-size: 1.6rem; margin-bottom: 0.5rem; }
+
+  .ind-name {
+    font-family: var(--font-display);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--blue-800);
+  }
+
+  /* CTA */
+  .cta-section {
+    background: linear-gradient(135deg, var(--blue-400) 0%, var(--blue-600) 100%);
+    color: white;
+    text-align: center;
+  }
+
+  .cta-section .section-title { color: white; }
+
+  .cta-sub { font-size: 1rem; color: rgba(255,255,255,0.8); margin-bottom: 2.5rem; max-width: 520px; margin-left: auto; margin-right: auto; }
+
+  .cta-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+  .btn-white {
+    background: white;
+    color: var(--blue-700);
+    padding: 0.85rem 2rem;
+    border-radius: var(--radius-md);
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.2s, transform 0.15s;
+    color: var(--blue-800);
+  }
+
+  .btn-white:hover { background: var(--blue-50); transform: translateY(-1px); }
+
+  .btn-ghost {
+    background: transparent;
+    color: white;
+    padding: 0.85rem 2rem;
+    border-radius: var(--radius-md);
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    display: inline-block;
+    border: 2px solid rgba(255,255,255,0.5);
+    transition: border-color 0.2s;
+  }
+
+  .btn-ghost:hover { border-color: white; }
+
+  /* CONTACT */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+
+  .contact-item {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .contact-icon {
+    width: 42px; height: 42px;
+    background: var(--blue-50);
+    border-radius: var(--radius-md);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+  }
+
+  .contact-label { font-size: 0.78rem; font-weight: 600; color: var(--blue-600); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 2px; }
+  .contact-value { font-size: 0.95rem; color: var(--gray-900); font-weight: 500; }
+
+  .contact-form {
+    background: white;
+    border: 1px solid #dce8f5;
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+  }
+
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+
+  .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 1rem; }
+
+  .form-group label { font-size: 0.82rem; font-weight: 600; color: var(--blue-900); }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    padding: 0.65rem 0.9rem;
+    border: 1px solid #dce8f5;
+    border-radius: var(--radius-sm);
+    color: var(--gray-900);
+    background: var(--gray-50);
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus { border-color: var(--blue-400); background: white; }
+
+  .form-group textarea { resize: vertical; min-height: 110px; }
+
+  .form-submit {
+    width: 100%;
+    background: var(--blue-600);
+    color: white;
+    padding: 0.85rem;
+    border-radius: var(--radius-md);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 0.5rem;
+  }
+
+  .form-submit:hover { background: var(--blue-800); }
+
+  /* FOOTER */
+  footer {
+    background: var(--gray-900);
+    color: rgba(255,255,255,0.7);
+    padding: 60px 5% 30px;
+  }
+
+  .footer-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    margin-bottom: 2rem;
+  }
+
+  .footer-logo {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.75rem;
+  }
+
+  .footer-logo span { color: var(--blue-400); }
+
+  .footer-tagline { font-size: 0.85rem; line-height: 1.6; max-width: 260px; margin-bottom: 1.5rem; }
+
+  .footer-social { display: flex; gap: 0.75rem; }
+
+  .social-link {
+    width: 34px; height: 34px;
+    background: rgba(255,255,255,0.07);
+    border-radius: var(--radius-sm);
+    display: flex; align-items: center; justify-content: center;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: background 0.2s;
+  }
+
+  .social-link:hover { background: var(--blue-600); }
+
+  .footer-col-title {
+    font-family: var(--font-display);
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+
+  .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+
+  .footer-links a {
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.55);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: white; }
+
+  .footer-bottom {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.35);
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  /* MOBILE NAV */
+  .mobile-nav {
+    display: none;
+    flex-direction: column;
+    background: white;
+    border-top: 1px solid #e8edf3;
+    padding: 1rem 5%;
+    gap: 0.75rem;
+    position: absolute;
+    top: 68px;
+    left: 0; right: 0;
+    z-index: 99;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  }
+
+  .mobile-nav.open { display: flex; }
+  .mobile-nav a { font-size: 0.95rem; font-weight: 500; color: var(--gray-600); text-decoration: none; padding: 0.4rem 0; }
+  .mobile-nav a:last-child { color: var(--blue-600); font-weight: 700; }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    .hero-inner { grid-template-columns: 1fr; }
+    .hero-visual { display: none; }
+    .why-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .nav-links { display: none; }
+    .nav-hamburger { display: flex; }
+  }
+
+  @media (max-width: 600px) {
+    .footer-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .hero { padding: 70px 5% 60px; }
+    .hero-stats { flex-wrap: wrap; gap: 1.25rem; }
+    section { padding: 60px 5%; }
+    .trust-bar { gap: 1rem; }
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-badge { animation: fadeUp 0.5s ease forwards; }
+  .hero h1 { animation: fadeUp 0.5s 0.1s ease both; }
+  .hero-sub { animation: fadeUp 0.5s 0.2s ease both; }
+  .hero-btns { animation: fadeUp 0.5s 0.3s ease both; }
+  .hero-stats { animation: fadeUp 0.5s 0.4s ease both; }
+  .hero-visual { animation: fadeUp 0.6s 0.3s ease both; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Shammah<span>Tech</span></a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#why-us">Why Us</a></li>
+    <li><a href="#industries">Industries</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#contact" class="nav-cta">Get a Free Assessment</a></li>
+  </ul>
+  <button class="nav-hamburger" onclick="toggleMobileNav()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#services" onclick="closeMobileNav()">Services</a>
+  <a href="#why-us" onclick="closeMobileNav()">Why Us</a>
+  <a href="#industries" onclick="closeMobileNav()">Industries</a>
+  <a href="#contact" onclick="closeMobileNav()">Contact</a>
+  <a href="#contact" onclick="closeMobileNav()">Get a Free Assessment</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">Serving BC Lower Mainland &amp; the US</div>
+      <h1>IT That Works <span>As Hard</span> As You Do</h1>
+      <p class="hero-sub">Shammah Technology Solutions delivers enterprise-grade IT support, cybersecurity, and cloud services — built for small businesses that can't afford downtime.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Book a Free Assessment</a>
+        <a href="#services" class="btn-outline">Our Services</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">24/7</div>
+          <div class="hero-stat-label">Monitoring &amp; Support</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">&lt;2hr</div>
+          <div class="hero-stat-label">Response Time</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">100%</div>
+          <div class="hero-stat-label">Client Satisfaction Goal</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-stack">
+        <div class="hero-card hero-card-back">
+          <div class="hc-title">Network Monitor</div>
+          <div class="hc-sub">All systems operational</div>
+        </div>
+        <div class="hero-card hero-card-main">
+          <div class="hc-icon">🛡</div>
+          <div class="hc-title">Shammah Security Dashboard</div>
+          <div class="hc-sub">Your business is protected</div>
+          <div class="hc-pills">
+            <span class="hc-pill">Managed IT</span>
+            <span class="hc-pill">Cloud</span>
+            <span class="hc-pill">Cyber</span>
+            <span class="hc-pill">Consulting</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><div class="trust-dot"></div> BC Lower Mainland</div>
+  <div class="trust-item"><div class="trust-dot"></div> United States</div>
+  <div class="trust-item"><div class="trust-dot"></div> SOC 2 Ready Practices</div>
+  <div class="trust-item"><div class="trust-dot"></div> Flat-Rate Pricing</div>
+  <div class="trust-item"><div class="trust-dot"></div> No Long-Term Lock-In</div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <div class="section-tag">What We Do</div>
+    <h2 class="section-title">Everything Your Business Needs to Stay Secure &amp; Running</h2>
+    <p class="section-sub">From day-to-day IT support to long-term technology strategy, we handle it — so you can focus on growing your business.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="svc-icon">🖥</div>
+        <div class="svc-title">Managed IT &amp; Support</div>
+        <p class="svc-desc">Proactive monitoring, helpdesk support, and device management — so issues get fixed before they slow you down.</p>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">🔒</div>
+        <div class="svc-title">Cybersecurity</div>
+        <p class="svc-desc">Threat detection, endpoint protection, and security awareness training to keep your data and clients safe.</p>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">☁️</div>
+        <div class="svc-title">Cloud Services</div>
+        <p class="svc-desc">Microsoft 365, Azure, and cloud migration strategies that are cost-effective and built to scale with you.</p>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">🌐</div>
+        <div class="svc-title">Networking &amp; Infrastructure</div>
+        <p class="svc-desc">Reliable wired and wireless networks, VPNs, firewalls, and infrastructure built for performance and security.</p>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon">📋</div>
+        <div class="svc-title">IT Consulting</div>
+        <p class="svc-desc">Strategic technology advice to align your IT investments with your business goals — no jargon, just clarity.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why-us" style="background: var(--gray-50);">
+  <div class="section-inner">
+    <div class="why-grid">
+      <div>
+        <div class="section-tag">Why Shammah</div>
+        <h2 class="section-title">Small Business Focus. Enterprise-Level Results.</h2>
+        <p class="section-sub">Most IT companies are built for large enterprises. We built Shammah Technology Solutions specifically for businesses like yours.</p>
+        <div class="why-points">
+          <div class="why-point">
+            <div class="why-num">01</div>
+            <div>
+              <div class="why-point-title">No Ticket Queues. Real People.</div>
+              <p class="why-point-desc">When something breaks, you reach a person who knows your setup — not a faceless support queue.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-num">02</div>
+            <div>
+              <div class="why-point-title">Flat-Rate, Predictable Pricing</div>
+              <p class="why-point-desc">No surprise bills. One monthly rate covers proactive monitoring, support, and maintenance.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-num">03</div>
+            <div>
+              <div class="why-point-title">Proactive, Not Reactive</div>
+              <p class="why-point-desc">We catch and resolve most issues before you ever notice them. Your business stays running.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-num">04</div>
+            <div>
+              <div class="why-point-title">Cross-Border Coverage</div>
+              <p class="why-point-desc">Operating in both the BC Lower Mainland and the US? We've got you covered on both sides of the border.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="why-visual">
+        <div class="why-big-stat">99.9%</div>
+        <div class="why-big-label">Target uptime for managed clients</div>
+        <div class="mini-stats">
+          <div class="mini-stat">
+            <div class="mini-stat-num">24/7</div>
+            <div class="mini-stat-label">System monitoring</div>
+          </div>
+          <div class="mini-stat">
+            <div class="mini-stat-num">&lt;2hr</div>
+            <div class="mini-stat-label">Response guarantee</div>
+          </div>
+          <div class="mini-stat">
+            <div class="mini-stat-num">1 call</div>
+            <div class="mini-stat-label">To reach your tech</div>
+          </div>
+          <div class="mini-stat">
+            <div class="mini-stat-num">0 lock</div>
+            <div class="mini-stat-label">No long-term contracts</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="section-inner">
+    <div class="section-tag" style="background: rgba(55,138,221,0.2); color: var(--blue-100);">Client Stories</div>
+    <h2 class="section-title">Businesses That Trust Shammah</h2>
+    <p class="section-sub" style="margin-bottom: 3rem;">Small teams. Big results. Here's what our clients say.</p>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Before Shammah, we were constantly dealing with network outages and slow computers. They sorted everything out in the first week and we haven't had a major issue since."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">MK</div>
+          <div>
+            <div class="testi-name">Mark K.</div>
+            <div class="testi-role">Owner, Retail Business – Vancouver, BC</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"We needed to migrate everything to the cloud and had no idea where to start. The Shammah team made it seamless. No data loss, no downtime. Truly impressive."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SP</div>
+          <div>
+            <div class="testi-name">Sarah P.</div>
+            <div class="testi-role">Director, Professional Services Firm – Seattle, WA</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"As a small firm handling sensitive client data, cybersecurity is critical. Shammah gave us enterprise-grade protection at a price we could actually afford."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">RN</div>
+          <div>
+            <div class="testi-name">Rachel N.</div>
+            <div class="testi-role">Managing Partner, Accounting Firm – Burnaby, BC</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section id="industries">
+  <div class="section-inner">
+    <div class="section-tag">Industries We Serve</div>
+    <h2 class="section-title">Built for the Businesses That Keep Communities Running</h2>
+    <p class="section-sub">We understand the unique IT challenges of small and growing businesses across a wide range of industries.</p>
+    <div class="industries-grid">
+      <div class="industry-card"><div class="ind-icon">⚖️</div><div class="ind-name">Legal &amp; Law Firms</div></div>
+      <div class="industry-card"><div class="ind-icon">🏥</div><div class="ind-name">Healthcare &amp; Medical</div></div>
+      <div class="industry-card"><div class="ind-icon">💰</div><div class="ind-name">Finance &amp; Accounting</div></div>
+      <div class="industry-card"><div class="ind-icon">🏗️</div><div class="ind-name">Construction &amp; Trades</div></div>
+      <div class="industry-card"><div class="ind-icon">🏪</div><div class="ind-name">Retail &amp; E-Commerce</div></div>
+      <div class="industry-card"><div class="ind-icon">📦</div><div class="ind-name">Logistics &amp; Supply Chain</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-section">
+  <div class="section-inner" style="text-align: center;">
+    <div class="section-tag" style="background: rgba(255,255,255,0.2); color: white;">Get Started</div>
+    <h2 class="section-title">Ready to Stop Fighting Your Technology?</h2>
+    <p class="cta-sub">Book a free, no-obligation IT assessment. We'll review your current setup and show you exactly where you can improve — no pressure, no jargon.</p>
+    <div class="cta-btns">
+      <a href="#contact" class="btn-white">Book My Free Assessment</a>
+      <a href="tel:+16041234567" class="btn-ghost">📞 Call Us Today</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div>
+        <div class="section-tag">Contact Us</div>
+        <h2 class="section-title">Let's Talk About Your IT</h2>
+        <p class="section-sub">Whether you have an urgent issue or just want to explore your options, we're here to help. No commitment required.</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div class="contact-label">Location</div>
+              <div class="contact-value">BC Lower Mainland &amp; US (Remote Available)</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <div class="contact-label">Phone</div>
+              <div class="contact-value">+1 (604) 123-4567</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value">hello@shammahtech.com</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <div class="contact-label">Hours</div>
+              <div class="contact-value">Mon–Fri 8am–6pm PT · Emergency 24/7</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" placeholder="John" />
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" placeholder="Smith" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Business Email</label>
+          <input type="email" id="email" placeholder="john@yourcompany.com" />
+        </div>
+        <div class="form-group">
+          <label for="company">Company Name</label>
+          <input type="text" id="company" placeholder="Your Company Inc." />
+        </div>
+        <div class="form-group">
+          <label for="service">Service Interested In</label>
+          <select id="service">
+            <option value="">Select a service...</option>
+            <option>Managed IT &amp; Support</option>
+            <option>Cybersecurity</option>
+            <option>Cloud Services</option>
+            <option>Networking &amp; Infrastructure</option>
+            <option>IT Consulting</option>
+            <option>Not sure — I need an assessment</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell Us About Your Situation</label>
+          <textarea id="message" placeholder="Brief description of your IT needs or current challenges..."></textarea>
+        </div>
+        <button class="form-submit" onclick="handleSubmit()">Send Message →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">Shammah<span>Tech</span></div>
+      <p class="footer-tagline">IT that works as hard as you do. Serving small businesses across BC's Lower Mainland and the US.</p>
+      <div class="footer-social">
+        <a href="#" class="social-link">in</a>
+        <a href="#" class="social-link">tw</a>
+        <a href="#" class="social-link">fb</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Services</div>
+      <ul class="footer-links">
+        <li><a href="#services">Managed IT</a></li>
+        <li><a href="#services">Cybersecurity</a></li>
+        <li><a href="#services">Cloud Services</a></li>
+        <li><a href="#services">Networking</a></li>
+        <li><a href="#services">IT Consulting</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Company</div>
+      <ul class="footer-links">
+        <li><a href="#why-us">About Us</a></li>
+        <li><a href="#industries">Industries</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact">Free Assessment</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:+16041234567">+1 (604) 123-4567</a></li>
+        <li><a href="mailto:hello@shammahtech.com">hello@shammahtech.com</a></li>
+        <li><a href="#">BC Lower Mainland</a></li>
+        <li><a href="#">United States (Remote)</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Shammah Technology Solutions. All rights reserved.</span>
+    <span>Privacy Policy · Terms of Service</span>
+  </div>
+</footer>
+
+<script>
+  function toggleMobileNav() {
+    document.getElementById('mobileNav').classList.toggle('open');
+  }
+  function closeMobileNav() {
+    document.getElementById('mobileNav').classList.remove('open');
+  }
+  function handleSubmit() {
+    const email = document.getElementById('email').value;
+    const fname = document.getElementById('fname').value;
+    if (!fname || !email) {
+      alert('Please fill in your name and email to continue.');
+      return;
+    }
+    alert('Thanks ' + fname + '! We\'ll be in touch within 1 business day. For urgent matters, call us directly at +1 (604) 123-4567.');
+  }
+</script>
+</body>
+</html>
